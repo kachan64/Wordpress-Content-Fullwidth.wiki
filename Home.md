@@ -9,5 +9,9 @@ Yes, if your theme's customization has the option to turn on/off sidebars or eve
 ### How to use?
 Pop this anywhere inside your theme's functions.php. Just make sure is before any closing brackets or else may render your site broken.
 
-Change is_page('home') to anything you want. Those are good examples of conditional tags from Wordpress Codex:
+Change `is_page('home')` to anything you want. Those are good examples of conditional tags from Wordpress Codex:
 [Conditional Tags](https://codex.wordpress.org/Conditional_Tags)
+
+You will need to find how your theme constructs fullwidth `rightsidebar fullwidth-layout no-slider` is one example from a theme which triggers fullwidth.
+
+Make sure the code for calling sidebar/s are also removed.
